@@ -1,0 +1,4 @@
+author_name: ""
+student_id: ""
+output_dir: "output"
+output_filename: "{student_id}-{author_name}.docx"
